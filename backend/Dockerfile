@@ -47,5 +47,9 @@ COPY . .
 # Expose the port that the application listens on.
 EXPOSE 8000
 
+COPY --chown=appuser:appuser . /app
+
 # Run the application.
 CMD ["fastapi", "run", "app.py", "--port", "8000"]
+
+

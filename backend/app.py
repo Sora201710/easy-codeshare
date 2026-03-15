@@ -29,5 +29,4 @@ def hello_word():
 
 @app.post("/submissions")
 def compile_code(req: Submission):
-    result = judge0.run(source_code=req.code_text, language=judge0.C)
-    return {"message": "received code", "code": result.stdout}
+    return {"message": "received code", "code": req.code_text}
