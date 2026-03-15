@@ -22,6 +22,11 @@ class Submission(BaseModel):
     code_text: str
 
 
+@app.get("/")
+def hello_word():
+    return {"message": "Hello World"}
+
+
 @app.post("/submissions")
 def compile_code(req: Submission):
     result = judge0.run(source_code=req.code_text, language=judge0.C)
