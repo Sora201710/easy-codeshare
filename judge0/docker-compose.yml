@@ -9,7 +9,6 @@ services:
     image: mrkushalsm/judge0:cgv2
     volumes:
       - ./judge0.conf:/judge0.conf:ro
-      - /sys/fs/cgroup:/sys/fs/cgroup:rw
     ports:
       - "2358:2358"
     privileged: true
